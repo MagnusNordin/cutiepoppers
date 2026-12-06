@@ -54,10 +54,19 @@ describe("the real catalogue", () => {
     expect(validateData(products, categories, imageExistsOnDisk)).toEqual([]);
   });
 
-  it("has all 36 motifs, each in at least one category", () => {
+  it("has all 44 motifs, each in at least one category", () => {
     const { products, categories } = loadData();
-    expect(products).toHaveLength(36);
-    expect(categories.map((c) => c.slug)).toEqual(["statement", "marint", "sport", "djur", "vardag", "souvenir"]);
+    expect(products).toHaveLength(44);
+    expect(categories.map((c) => c.slug)).toEqual([
+      "statement",
+      "marint",
+      "sport",
+      "djur",
+      "vardag",
+      "souvenir",
+      "jul",
+      "natur",
+    ]);
     expect(products.find((p) => p.slug === "badhytt").categories).toEqual(["souvenir"]);
   });
 });

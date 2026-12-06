@@ -606,5 +606,141 @@
     ],
     "inStock": true,
     "order": 36
+  },
+  {
+    "slug": "julgran",
+    "name": "Julgran",
+    "categories": ["jul"],
+    "sizeCm": 4,
+    "description": "En liten julgran med röda kulor. Tänd julstämningen redan i oktober — ingen barrning, inga sladdar.",
+    "images": [
+      {
+        "src": "christmas-tree-green.jpg",
+        "alt": "Julgran i grönt med röda kulor, 3D-printade örhängen (bild 1)"
+      },
+      {
+        "src": "christmas-tree-keyring-green.jpg",
+        "alt": "Julgran i grönt med röda kulor, 3D-printad nyckelring (bild 2)"
+      }
+    ],
+    "inStock": true,
+    "order": 37
+  },
+  {
+    "slug": "pepparkaksgubbe",
+    "name": "Pepparkaksgubbe",
+    "categories": ["jul"],
+    "sizeCm": 4,
+    "description": "En glad pepparkaksgubbe med kristyr och knappar. Garanterat smulfri, och han går inte av på mitten.",
+    "images": [
+      {
+        "src": "gingerbread-brown.jpg",
+        "alt": "Pepparkaksgubbe i brunt med vit kristyr, 3D-printade örhängen (bild 1)"
+      },
+      {
+        "src": "gingerbread-keyring-brown.jpg",
+        "alt": "Pepparkaksgubbe i brunt med vit kristyr, 3D-printad nyckelring (bild 2)"
+      }
+    ],
+    "inStock": true,
+    "order": 38
+  },
+  {
+    "slug": "lussekatt",
+    "name": "Lussekatt",
+    "categories": ["jul"],
+    "sizeCm": 4.5,
+    "description": "Den klassiska S-formade lussekatten, saffransgul och lika söt. Luciamorgonens bästa accessoar.",
+    "images": [
+      {
+        "src": "lussekatt-yellow.jpg",
+        "alt": "Lussekatt i gult, 3D-printade örhängen (bild 1)"
+      },
+      {
+        "src": "lussekatt-keyring-yellow.jpg",
+        "alt": "Lussekatt i gult, 3D-printad nyckelring (bild 2)"
+      }
+    ],
+    "inStock": true,
+    "order": 39
+  },
+  {
+    "slug": "mane-och-stjarna",
+    "name": "Måne och stjärna",
+    "categories": ["natur"],
+    "sizeCm": 4,
+    "description": "En måne i ena örat och en stjärna i det andra. Ett omaka par för drömmare och nattugglor.",
+    "images": [
+      {
+        "src": "moon-star-yellow.jpg",
+        "alt": "Måne och stjärna i gult, 3D-printade örhängen"
+      }
+    ],
+    "inStock": true,
+    "order": 40
+  },
+  {
+    "slug": "jordgubbe",
+    "name": "Jordgubbe",
+    "categories": ["natur"],
+    "sizeCm": 3.5,
+    "description": "En röd jordgubbe med gröna blad. Svensk sommar att bära året runt — utan grädde.",
+    "images": [
+      {
+        "src": "strawberry-red.jpg",
+        "alt": "Jordgubbe i rött och grönt, 3D-printade örhängen"
+      }
+    ],
+    "inStock": true,
+    "order": 41
+  },
+  {
+    "slug": "solros",
+    "name": "Solros",
+    "categories": ["natur"],
+    "sizeCm": 5,
+    "description": "En solros som alltid vänder sig mot ljuset. Ett glatt litet solsken, även en grå tisdag.",
+    "images": [
+      {
+        "src": "sunflower-keyring-yellow.jpg",
+        "alt": "Solros i gult med brunt frö, 3D-printad nyckelring"
+      }
+    ],
+    "inStock": true,
+    "order": 42
+  },
+  {
+    "slug": "horus-oga",
+    "name": "Horus öga",
+    "categories": ["statement"],
+    "sizeCm": 5,
+    "description": "Horus öga, den forntida egyptiska symbolen för skydd och läkning. Grafisk och lite mystisk.",
+    "images": [
+      {
+        "src": "eye-of-horus-keyring-black.jpg",
+        "alt": "Horus öga i svart, 3D-printad nyckelring (bild 1)"
+      },
+      {
+        "src": "eye-of-horus-keyring-grey.jpg",
+        "alt": "Horus öga i grått, 3D-printad nyckelring (bild 2)"
+      }
+    ],
+    "inStock": true,
+    "order": 43
+  },
+  {
+    "slug": "lagt-batteri",
+    "name": "Lågt batteri",
+    "categories": ["statement"],
+    "sizeCm": 3.5,
+    "description": "Ett batteri på sista strecket. För dagar när du kör på reserven och vill att alla ska veta det.",
+    "images": [
+      {
+        "src": "battery-low-black.jpg",
+        "alt": "Lågt batteri i svart och rött, 3D-printade örhängen"
+      }
+    ],
+    "inStock": true,
+    "order": 44
   }
 ]
