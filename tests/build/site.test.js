@@ -25,8 +25,8 @@ describe("start page", () => {
     expect(doc.querySelector('link[rel="canonical"]').getAttribute("href")).toBe("https://cutiepoppers.shop/");
   });
 
-  it("renders all 44 products", () => {
-    expect(doc.querySelectorAll("[data-grid] .product-card")).toHaveLength(44);
+  it("renders all 45 products", () => {
+    expect(doc.querySelectorAll("[data-grid] .product-card")).toHaveLength(45);
   });
 
   it("gives every image alt text and intrinsic dimensions", () => {

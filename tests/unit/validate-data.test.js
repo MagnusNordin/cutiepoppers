@@ -54,9 +54,9 @@ describe("the real catalogue", () => {
     expect(validateData(products, categories, imageExistsOnDisk)).toEqual([]);
   });
 
-  it("has all 44 motifs, each in at least one category", () => {
+  it("has all 45 motifs, each in at least one category", () => {
     const { products, categories } = loadData();
-    expect(products).toHaveLength(44);
+    expect(products).toHaveLength(45);
     expect(categories.map((c) => c.slug)).toEqual([
       "statement",
       "marint",
