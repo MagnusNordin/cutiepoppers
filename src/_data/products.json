@@ -1,5 +1,62 @@
 [
   {
+    "slug": "julgran",
+    "name": "Julgran",
+    "categories": ["jul"],
+    "sizeCm": 4,
+    "description": "En liten julgran med röda kulor. Tänd julstämningen redan i oktober — ingen barrning, inga sladdar.",
+    "images": [
+      {
+        "src": "christmas-tree-green.jpg",
+        "alt": "Julgran i grönt med röda kulor, 3D-printade örhängen (bild 1)"
+      },
+      {
+        "src": "christmas-tree-keyring-green.jpg",
+        "alt": "Julgran i grönt med röda kulor, 3D-printad nyckelring (bild 2)"
+      }
+    ],
+    "inStock": true,
+    "order": 1
+  },
+  {
+    "slug": "pepparkaksgubbe",
+    "name": "Pepparkaksgubbe",
+    "categories": ["jul"],
+    "sizeCm": 4,
+    "description": "En glad pepparkaksgubbe med kristyr och knappar. Garanterat smulfri, och han går inte av på mitten.",
+    "images": [
+      {
+        "src": "gingerbread-brown.jpg",
+        "alt": "Pepparkaksgubbe i brunt med vit kristyr, 3D-printade örhängen (bild 1)"
+      },
+      {
+        "src": "gingerbread-keyring-brown.jpg",
+        "alt": "Pepparkaksgubbe i brunt med vit kristyr, 3D-printad nyckelring (bild 2)"
+      }
+    ],
+    "inStock": true,
+    "order": 2
+  },
+  {
+    "slug": "lussekatt",
+    "name": "Lussekatt",
+    "categories": ["jul"],
+    "sizeCm": 4.5,
+    "description": "Den klassiska S-formade lussekatten, saffransgul och lika söt. Luciamorgonens bästa accessoar.",
+    "images": [
+      {
+        "src": "lussekatt-yellow.jpg",
+        "alt": "Lussekatt i gult, 3D-printade örhängen (bild 1)"
+      },
+      {
+        "src": "lussekatt-keyring-yellow.jpg",
+        "alt": "Lussekatt i gult, 3D-printad nyckelring (bild 2)"
+      }
+    ],
+    "inStock": true,
+    "order": 3
+  },
+  {
     "slug": "badhytt",
     "name": "Badhytt",
     "categories": ["souvenir"],
@@ -17,7 +74,7 @@
       }
     ],
     "inStock": true,
-    "order": 1
+    "order": 4
   },
   {
     "slug": "fotbollsspelare",
@@ -37,7 +94,7 @@
       }
     ],
     "inStock": true,
-    "order": 2
+    "order": 5
   },
   {
     "slug": "fotboll",
@@ -57,7 +114,7 @@
       }
     ],
     "inStock": true,
-    "order": 3
+    "order": 6
   },
   {
     "slug": "gymnastik",
@@ -72,7 +129,7 @@
       }
     ],
     "inStock": true,
-    "order": 4
+    "order": 7
   },
   {
     "slug": "hjo-hjarta",
@@ -87,7 +144,7 @@
       }
     ],
     "inStock": true,
-    "order": 5
+    "order": 8
   },
   {
     "slug": "blackfisk",
@@ -102,7 +159,7 @@
       }
     ],
     "inStock": true,
-    "order": 6
+    "order": 9
   },
   {
     "slug": "krafta",
@@ -117,7 +174,7 @@
       }
     ],
     "inStock": true,
-    "order": 7
+    "order": 10
   },
   {
     "slug": "ankare",
@@ -132,7 +189,7 @@
       }
     ],
     "inStock": true,
-    "order": 8
+    "order": 11
   },
   {
     "slug": "krabba",
@@ -147,7 +204,7 @@
       }
     ],
     "inStock": true,
-    "order": 9
+    "order": 12
   },
   {
     "slug": "segelbat",
@@ -162,7 +219,7 @@
       }
     ],
     "inStock": true,
-    "order": 10
+    "order": 13
   },
   {
     "slug": "hummer",
@@ -177,7 +234,7 @@
       }
     ],
     "inStock": true,
-    "order": 11
+    "order": 14
   },
   {
     "slug": "fyr",
@@ -192,7 +249,7 @@
       }
     ],
     "inStock": true,
-    "order": 12
+    "order": 15
   },
   {
     "slug": "manet",
@@ -207,7 +264,7 @@
       }
     ],
     "inStock": true,
-    "order": 13
+    "order": 16
   },
   {
     "slug": "katt",
@@ -222,7 +279,7 @@
       }
     ],
     "inStock": true,
-    "order": 14
+    "order": 17
   },
   {
     "slug": "hast",
@@ -241,7 +298,7 @@
       }
     ],
     "inStock": true,
-    "order": 15
+    "order": 18
   },
   {
     "slug": "motorcykel",
@@ -256,7 +313,7 @@
       }
     ],
     "inStock": true,
-    "order": 16
+    "order": 19
   },
   {
     "slug": "kaffe",
@@ -271,7 +328,7 @@
       }
     ],
     "inStock": true,
-    "order": 17
+    "order": 20
   },
   {
     "slug": "horlurar",
@@ -286,7 +343,7 @@
       }
     ],
     "inStock": true,
-    "order": 18
+    "order": 21
   },
   {
     "slug": "mus",
@@ -301,7 +358,7 @@
       }
     ],
     "inStock": true,
-    "order": 19
+    "order": 22
   },
   {
     "slug": "morgonsimmare",
@@ -316,7 +373,7 @@
       }
     ],
     "inStock": true,
-    "order": 20
+    "order": 23
   },
   {
     "slug": "overtankare",
@@ -331,7 +388,7 @@
       }
     ],
     "inStock": true,
-    "order": 21
+    "order": 24
   },
   {
     "slug": "sprakpolis",
@@ -346,7 +403,7 @@
       }
     ],
     "inStock": true,
-    "order": 22
+    "order": 25
   },
   {
     "slug": "sax",
@@ -361,7 +418,7 @@
       }
     ],
     "inStock": true,
-    "order": 23
+    "order": 26
   },
   {
     "slug": "treenighet",
@@ -380,7 +437,7 @@
       }
     ],
     "inStock": true,
-    "order": 24
+    "order": 27
   },
   {
     "slug": "kvinnosymbol",
@@ -395,7 +452,7 @@
       }
     ],
     "inStock": true,
-    "order": 25
+    "order": 28
   },
   {
     "slug": "fred",
@@ -414,7 +471,7 @@
       }
     ],
     "inStock": true,
-    "order": 26
+    "order": 29
   },
   {
     "slug": "innebandy",
@@ -429,7 +486,7 @@
       }
     ],
     "inStock": true,
-    "order": 27
+    "order": 30
   },
   {
     "slug": "leopard",
@@ -445,7 +502,7 @@
       }
     ],
     "inStock": true,
-    "order": 28
+    "order": 31
   },
   {
     "slug": "basketboll-ifylld",
@@ -460,7 +517,7 @@
       }
     ],
     "inStock": true,
-    "order": 29
+    "order": 32
   },
   {
     "slug": "ingen-marionett",
@@ -475,7 +532,7 @@
       }
     ],
     "inStock": true,
-    "order": 30
+    "order": 33
   },
   {
     "slug": "handbollsskytt",
@@ -490,7 +547,7 @@
       }
     ],
     "inStock": true,
-    "order": 31
+    "order": 34
   },
   {
     "slug": "basketbollkorg",
@@ -509,7 +566,7 @@
       }
     ],
     "inStock": true,
-    "order": 32
+    "order": 35
   },
   {
     "slug": "basketboll",
@@ -528,7 +585,7 @@
       }
     ],
     "inStock": true,
-    "order": 33
+    "order": 36
   },
   {
     "slug": "basketbollsskytt",
@@ -551,7 +608,7 @@
       }
     ],
     "inStock": true,
-    "order": 34
+    "order": 37
   },
   {
     "slug": "basketbollsdribblare",
@@ -578,7 +635,7 @@
       }
     ],
     "inStock": true,
-    "order": 35
+    "order": 38
   },
   {
     "slug": "hjarta",
@@ -605,6 +662,85 @@
       }
     ],
     "inStock": true,
-    "order": 36
+    "order": 39
+  },
+  {
+    "slug": "mane-och-stjarna",
+    "name": "Måne och stjärna",
+    "categories": ["natur"],
+    "sizeCm": 4,
+    "description": "En måne i ena örat och en stjärna i det andra. Ett omaka par för drömmare och nattugglor.",
+    "images": [
+      {
+        "src": "moon-star-yellow.jpg",
+        "alt": "Måne och stjärna i gult, 3D-printade örhängen"
+      }
+    ],
+    "inStock": true,
+    "order": 40
+  },
+  {
+    "slug": "jordgubbe",
+    "name": "Jordgubbe",
+    "categories": ["natur"],
+    "sizeCm": 3.5,
+    "description": "En röd jordgubbe med gröna blad. Svensk sommar att bära året runt — utan grädde.",
+    "images": [
+      {
+        "src": "strawberry-red.jpg",
+        "alt": "Jordgubbe i rött och grönt, 3D-printade örhängen"
+      }
+    ],
+    "inStock": true,
+    "order": 41
+  },
+  {
+    "slug": "solros",
+    "name": "Solros",
+    "categories": ["natur"],
+    "sizeCm": 5,
+    "description": "En solros som alltid vänder sig mot ljuset. Ett glatt litet solsken, även en grå tisdag.",
+    "images": [
+      {
+        "src": "sunflower-keyring-yellow.jpg",
+        "alt": "Solros i gult med brunt frö, 3D-printad nyckelring"
+      }
+    ],
+    "inStock": true,
+    "order": 42
+  },
+  {
+    "slug": "horus-oga",
+    "name": "Horus öga",
+    "categories": ["statement"],
+    "sizeCm": 5,
+    "description": "Horus öga, den forntida egyptiska symbolen för skydd och läkning. Grafisk och lite mystisk.",
+    "images": [
+      {
+        "src": "eye-of-horus-keyring-black.jpg",
+        "alt": "Horus öga i svart, 3D-printad nyckelring (bild 1)"
+      },
+      {
+        "src": "eye-of-horus-keyring-grey.jpg",
+        "alt": "Horus öga i grått, 3D-printad nyckelring (bild 2)"
+      }
+    ],
+    "inStock": true,
+    "order": 43
+  },
+  {
+    "slug": "lagt-batteri",
+    "name": "Lågt batteri",
+    "categories": ["statement"],
+    "sizeCm": 3.5,
+    "description": "Ett batteri på sista strecket. För dagar när du kör på reserven och vill att alla ska veta det.",
+    "images": [
+      {
+        "src": "battery-low-black.jpg",
+        "alt": "Lågt batteri i svart och rött, 3D-printade örhängen"
+      }
+    ],
+    "inStock": true,
+    "order": 44
   }
 ]

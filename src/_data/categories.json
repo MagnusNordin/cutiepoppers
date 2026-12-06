@@ -34,5 +34,17 @@
     "name": "Souvenir",
     "title": "Souvenirer från Hjo",
     "intro": "Souvenirer från Hjo: den karakteristiska badhytten och ett hjärta för trästaden vid Vättern. Ett minne att bära med sig hem."
+  },
+  {
+    "slug": "jul",
+    "name": "Jul",
+    "title": "Julörhängen",
+    "intro": "Julgranar, pepparkaksgubbar och lussekatter. Julörhängen och nyckelringar som gör december lite mysigare — och fungerar fint som julklapp."
+  },
+  {
+    "slug": "natur",
+    "name": "Natur",
+    "title": "Örhängen från naturen",
+    "intro": "Solrosor, jordgubbar, månen och stjärnorna. Motiv från trädgården och natthimlen, 3D-printade i den färg du väljer."
   }
 ]
