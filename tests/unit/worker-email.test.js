@@ -14,7 +14,7 @@ const order = {
     message: "Present\ntill Lisa",
   },
   items: [
-    { name: "Krabba", kindLabel: "Örhängen", options: "Röd · guldkrok", qty: 2, totalOre: 10000 },
+    { slug: "krabba", name: "Krabba", kindLabel: "Örhängen", options: "Röd · guldkrok", qty: 2, totalOre: 10000 },
     { name: "Kaffe", kindLabel: "Nyckelring", options: "Svart", qty: 1, totalOre: 3000 },
   ],
   subtotalOre: 13000,
@@ -39,6 +39,16 @@ describe("owner e-mail", () => {
     expect(mail.text).toContain("lägg till PostNord-frakt");
     expect(mail.text).toContain("Adress: Storgatan 1, 123 45 Huddinge");
     expect(mail.text).toContain("Meddelande: Present\ntill Lisa");
+  });
+
+  it("links each line to its product page", () => {
+    expect(mail.text).toMatch(/• Krabba – .*\skr\n {2}https:\/\/cutiepoppers\.shop\/motiv\/krabba\/\n/);
+    expect(mail.html).toContain('<a href="https://cutiepoppers.shop/motiv/krabba/">Krabba</a>');
+  });
+
+  it("leaves lines without a slug unlinked", () => {
+    expect(mail.html).toContain(">Kaffe</td>");
+    expect(mail.text).toMatch(/• Kaffe – .*\skr\nSumma/);
   });
 
   it("escapes customer input in HTML", () => {

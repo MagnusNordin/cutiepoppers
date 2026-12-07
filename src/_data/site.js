@@ -8,7 +8,7 @@ const TURNSTILE_TEST_SITE_KEY = "1x00000000000000000000AA";
 export default {
   env,
   isProduction: env === "production",
-  url: "https://cutiepoppers.shop",
+  url: SHOP.url,
   name: "Cutie Poppers",
   lang: "sv",
   locale: "sv_SE",
