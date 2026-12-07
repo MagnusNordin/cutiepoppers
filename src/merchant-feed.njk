@@ -9,8 +9,8 @@ eleventyExcludeFromCollections: true
 <link>{{ site.url }}/</link>
 <description>{{ site.description }}</description>
 {%- asyncEach p in products | sortProducts %}
-{%- set imageUrl = p.images[0].src | imageUrl(site.url) %}
-{%- for k in site.kinds %}
+{%- asyncEach k in site.kinds %}
+{%- set imageUrl = (p.images | imageForKind(k.id)).src | imageUrl(site.url) %}
 <item>
   <g:id>{{ p.slug }}-{{ k.id }}</g:id>
   <g:item_group_id>{{ p.slug }}</g:item_group_id>
@@ -27,7 +27,7 @@ eleventyExcludeFromCollections: true
   <g:material>PLA</g:material>
   <g:size>{{ p.sizeCm }} cm</g:size>
 </item>
-{%- endfor %}
+{%- endeach %}
 {%- endeach %}
 </channel>
 </rss>

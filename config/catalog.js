@@ -35,3 +35,8 @@ export function tintFor(index) {
   const tints = ["#F9C9CC", "#E4DEE6", "#FDEEFA", "#FCE1EF", "#DCE1F7", "#FBF0B8", "#D4EEDB", "#E6D6F2"];
   return tints[index % tints.length];
 }
+
+/** The first photo showing the given kind (untagged photos are earrings), else the first photo. */
+export function imageForKind(images, kind) {
+  return images.find((img) => (img.kind || "earring") === kind) || images[0];
+}
