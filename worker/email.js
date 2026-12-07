@@ -1,4 +1,5 @@
 // Order e-mails: plain text + simple HTML, sent through the Resend API.
+import { SHOP } from "../src/js/lib/catalog.js";
 import { formatKr } from "../src/js/lib/format.js";
 
 export function escapeHtml(text) {
@@ -10,14 +11,23 @@ export function escapeHtml(text) {
     .replace(/'/g, "&#39;");
 }
 
+/** Product page for an order line, so the exact motif can be looked up from the e-mail. */
+export function productUrl(slug) {
+  return `${SHOP.url}/motiv/${encodeURIComponent(slug)}/`;
+}
+
 const lineText = (l) =>
-  `• ${l.name} – ${l.kindLabel}${l.qty > 1 ? ` × ${l.qty}` : ""} – ${l.options} – ${formatKr(l.totalOre)}`;
+  `• ${l.name} – ${l.kindLabel}${l.qty > 1 ? ` × ${l.qty}` : ""} – ${l.options} – ${formatKr(l.totalOre)}` +
+  (l.slug ? `\n  ${productUrl(l.slug)}` : "");
+
+const nameHtml = (l) =>
+  l.slug ? `<a href="${escapeHtml(productUrl(l.slug))}">${escapeHtml(l.name)}</a>` : escapeHtml(l.name);
 
 function itemsHtml(order) {
   const rows = order.items
     .map(
       (l) =>
-        `<tr><td style="padding:4px 12px 4px 0">${escapeHtml(l.name)}</td><td style="padding:4px 12px 4px 0">${escapeHtml(l.kindLabel)}${l.qty > 1 ? ` × ${l.qty}` : ""}</td><td style="padding:4px 12px 4px 0">${escapeHtml(l.options)}</td><td style="padding:4px 0;text-align:right">${escapeHtml(formatKr(l.totalOre))}</td></tr>`,
+        `<tr><td style="padding:4px 12px 4px 0">${nameHtml(l)}</td><td style="padding:4px 12px 4px 0">${escapeHtml(l.kindLabel)}${l.qty > 1 ? ` × ${l.qty}` : ""}</td><td style="padding:4px 12px 4px 0">${escapeHtml(l.options)}</td><td style="padding:4px 0;text-align:right">${escapeHtml(formatKr(l.totalOre))}</td></tr>`,
     )
     .join("");
   return `<table style="border-collapse:collapse">${rows}<tr><td colspan="3" style="padding-top:8px"><strong>Summa</strong></td><td style="padding-top:8px;text-align:right"><strong>${escapeHtml(formatKr(order.subtotalOre))} + frakt</strong></td></tr></table>`;
