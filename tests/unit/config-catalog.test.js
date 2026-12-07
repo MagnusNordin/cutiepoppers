@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   categoryBySlug,
   colorDots,
+  imageForKind,
   productsInCategory,
   relatedProducts,
   sortProducts,
@@ -42,5 +43,14 @@ describe("build catalogue helpers", () => {
   it("cycles tints", () => {
     expect(tintFor(0)).toBe(tintFor(8));
     expect(tintFor(1)).not.toBe(tintFor(0));
+  });
+
+  it("picks the photo matching the kind, falling back to the first", () => {
+    const e = { src: "e.jpg" };
+    const k = { src: "k.jpg", kind: "keyring" };
+    expect(imageForKind([e, k], "keyring")).toBe(k);
+    expect(imageForKind([e, k], "earring")).toBe(e);
+    expect(imageForKind([e], "keyring")).toBe(e);
+    expect(imageForKind([k], "earring")).toBe(k);
   });
 });

@@ -173,4 +173,17 @@ describe("Google Merchant feed", () => {
       expect(existsInSite(new URL(image).pathname), image).toBe(true);
     }
   });
+
+  it("shows the keyring photo on keyring items when there is one", () => {
+    const image = (id) =>
+      tag(
+        items.find((i) => tag(i, "id") === id),
+        "image_link",
+      );
+    const both = products.filter(
+      (p) => p.images.some((img) => img.kind === "keyring") && p.images.some((img) => img.kind !== "keyring"),
+    );
+    expect(both.length).toBeGreaterThan(0);
+    for (const p of both) expect(image(`${p.slug}-keyring`)).not.toBe(image(`${p.slug}-earring`));
+  });
 });

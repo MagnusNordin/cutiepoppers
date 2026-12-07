@@ -12,7 +12,8 @@
       },
       {
         "src": "christmas-tree-keyring-green.jpg",
-        "alt": "Julgran i grönt med röda kulor, 3D-printad nyckelring (bild 2)"
+        "alt": "Julgran i grönt med röda kulor, 3D-printad nyckelring (bild 2)",
+        "kind": "keyring"
       }
     ],
     "inStock": true,
@@ -31,7 +32,8 @@
       },
       {
         "src": "gingerbread-keyring-brown.jpg",
-        "alt": "Pepparkaksgubbe i brunt med vit kristyr, 3D-printad nyckelring (bild 2)"
+        "alt": "Pepparkaksgubbe i brunt med vit kristyr, 3D-printad nyckelring (bild 2)",
+        "kind": "keyring"
       }
     ],
     "inStock": true,
@@ -50,7 +52,8 @@
       },
       {
         "src": "lussekatt-keyring-yellow.jpg",
-        "alt": "Lussekatt i gult, 3D-printad nyckelring (bild 2)"
+        "alt": "Lussekatt i gult, 3D-printad nyckelring (bild 2)",
+        "kind": "keyring"
       }
     ],
     "inStock": true,
@@ -69,7 +72,8 @@
       },
       {
         "src": "snowflake-keyring-white.jpg",
-        "alt": "Snöflinga i vitt, 3D-printad nyckelring (bild 2)"
+        "alt": "Snöflinga i vitt, 3D-printad nyckelring (bild 2)",
+        "kind": "keyring"
       }
     ],
     "inStock": true,
@@ -600,7 +604,8 @@
       },
       {
         "src": "basketball-ball-key-pink.jpg",
-        "alt": "Basketboll i rosa, 3D-printade örhängen (bild 2)"
+        "alt": "Basketboll i rosa, 3D-printad nyckelring (bild 2)",
+        "kind": "keyring"
       }
     ],
     "inStock": true,
@@ -722,7 +727,8 @@
     "images": [
       {
         "src": "sunflower-keyring-yellow.jpg",
-        "alt": "Solros i gult med brunt frö, 3D-printad nyckelring"
+        "alt": "Solros i gult med brunt frö, 3D-printad nyckelring",
+        "kind": "keyring"
       }
     ],
     "inStock": true,
@@ -737,11 +743,13 @@
     "images": [
       {
         "src": "eye-of-horus-keyring-black.jpg",
-        "alt": "Horus öga i svart, 3D-printad nyckelring (bild 1)"
+        "alt": "Horus öga i svart, 3D-printad nyckelring (bild 1)",
+        "kind": "keyring"
       },
       {
         "src": "eye-of-horus-keyring-grey.jpg",
-        "alt": "Horus öga i grått, 3D-printad nyckelring (bild 2)"
+        "alt": "Horus öga i grått, 3D-printad nyckelring (bild 2)",
+        "kind": "keyring"
       }
     ],
     "inStock": true,

@@ -57,6 +57,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("category", catalog.categoryBySlug);
   eleventyConfig.addFilter("related", catalog.relatedProducts);
   eleventyConfig.addFilter("tint", catalog.tintFor);
+  eleventyConfig.addFilter("imageForKind", catalog.imageForKind);
   eleventyConfig.addGlobalData("dots", () => catalog.colorDots());
 
   // SEO
